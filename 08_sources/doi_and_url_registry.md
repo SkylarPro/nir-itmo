@@ -1,7 +1,17 @@
 # DOI и URL registry
 
-Статус: заготовка для заполнения.
+Статус: предварительный реестр Этапа 0. Перед финальной сдачей каждый источник должен быть проверен на доступность, точность реквизитов, тип источника и пригодность для цитирования.
 
 | № | Источник | DOI / URL | Тип | Статус проверки |
 |---:|---|---|---|---|
-| 1 | TBD | TBD | TBD | TBD |
+| 1 | Goodhue, D. L., & Thompson, R. L. (1995). Task-Technology Fit and Individual Performance | https://aisel.aisnet.org/misq/vol19/iss2/5/ | базовая научная теория | Предварительно добавлен; требуется финальная библиографическая проверка |
+| 2 | Noy, S., & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence | https://www.science.org/doi/10.1126/science.adh2586 | научная эмпирическая статья | Предварительно добавлен; требуется проверка полного текста и качества источника |
+| 3 | Brynjolfsson, E., Li, D., & Raymond, L. (2023). Generative AI at Work | https://www.nber.org/papers/w31161 | научная working paper / эмпирическое исследование | Предварительно добавлен; требуется проверка пригодности как одной из 5 статей |
+| 4 | Harvard Digital Data Design Institute. Navigating the Jagged Technological Frontier | https://d3.harvard.edu/navigating-the-jagged-technological-frontier/ | академический / исследовательский материал | Предварительно добавлен; использовать для обоснования неоднородности эффекта ИИ |
+| 5 | BCG. How People Can Create and Destroy Value with Generative AI | https://www.bcg.com/publications/2023/how-people-create-and-destroy-value-with-gen-ai | бизнес-источник и описание исследования консультантов | Предварительно добавлен; использовать как отраслевую и эмпирическую опору, не как единственный научный источник |
+| 6 | McKinsey. What McKinsey learned while creating its generative AI platform | https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/what-mckinsey-learned-while-creating-its-generative-ai-platform | корпоративный источник | Предварительно добавлен; подтверждает реальное внедрение ИИ в консалтинге |
+| 7 | PwC. PwC US and UK accelerate AI adoption and announce ChatGPT Enterprise relationship | https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-us-uk-accelerating-ai-chatgpt-enterprise-adoption.html | корпоративный источник | Предварительно добавлен; подтверждает масштаб внедрения ИИ в профессиональных сервисах |
+| 8 | Deloitte. Pairing Deloitte human insights with AI technology | https://www.deloitte.com/uk/en/about/story/impact/pairing-deloitte-human-insights-with-ai-technology.html | корпоративный источник | Предварительно добавлен; подтверждает внутреннего ИИ-помощника PairD |
+| 9 | Deloitte. Deloitte launches DARTbot internal chatbot | https://www2.deloitte.com/us/en/pages/about-deloitte/articles/press-releases/deloitte-launches-innovative-dartbot-internal-chatbot.html | корпоративный источник | Предварительно добавлен; подтверждает внутреннего ИИ-помощника для профессиональных задач |
+| 10 | Accenture. Accenture to invest 3 billion in AI to accelerate clients' reinvention | https://newsroom.accenture.com/news/2023/accenture-to-invest-3-billion-in-ai-to-accelerate-clients-reinvention | корпоративный источник | Предварительно добавлен; использовать как отраслевой фон |
+| 11 | OpenAI. Introducing OpenAI's Frontier Alliance partners | https://openai.com/index/frontier-alliance-partners/ | корпоративный / технологический источник | Предварительно добавлен; использовать осторожно как текущий факт партнерской экосистемы |
