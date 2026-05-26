@@ -6,6 +6,8 @@
 
 1. Goodhue, D. L., & Thompson, R. L. (1995). Task-Technology Fit and Individual Performance. MIS Quarterly.
    URL для проверки: https://aisel.aisnet.org/misq/vol19/iss2/5/
+   DOI: https://doi.org/10.2307/249689
+   Локальный рабочий текст: `08_sources/full_texts/extracted_text/goodhue_thompson_1995_task_technology_fit_and_individual_performance_ru_ocr.txt`.
 
 ## Научные статьи и академические материалы для проверки
 
