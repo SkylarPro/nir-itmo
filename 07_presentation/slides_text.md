@@ -28,9 +28,9 @@
 
 Генеративный ИИ уже встроен в работу консалтинговых и профессиональных сервисных компаний.
 
-- McKinsey описывает Lilli как внутреннюю платформу работы со знаниями: более 500 000 запросов в месяц и заявленная экономия до 30% времени при поиске и синтезе знаний (McKinsey, проверено 26.05.2026).
-- PwC раскрывает более 3 000 внутренних сценариев применения ИИ, включая налоговую работу, ответы на предложения, отчеты и панели (PwC, 2024).
-- Thomson Reuters Institute показывает рост организационного использования ИИ в профессиональных сервисах до 40%, но только 18% респондентов знают об отслеживании окупаемости ИИ-инструментов (Thomson Reuters Institute, 2026).
+- В материале McKinsey ["Rewiring the way McKinsey works with Lilli"](https://www.mckinsey.com/capabilities/tech-and-ai/how-we-help-clients/rewiring-the-way-mckinsey-works-with-lilli) Lilli описана как внутренняя платформа работы со знаниями: более 500 000 запросов в месяц и заявленная экономия до 30% времени при поиске и синтезе знаний (проверено 26.05.2026).
+- В пресс-релизе PwC ["PwC US and UK announce alliance with OpenAI and become first reseller of ChatGPT Enterprise"](https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-us-uk-accelerating-ai-chatgpt-enterprise-adoption.html) раскрыто более 3 000 внутренних сценариев применения ИИ, включая налоговую работу, ответы на предложения, отчеты и панели (29.05.2024).
+- В отчете Thomson Reuters Institute ["2026 Future of Professionals C-Suite Survey: AI in professional services"](https://www.thomsonreuters.com/en-us/posts/technology/ai-in-professional-services-report-2026/) показан рост организационного использования ИИ в профессиональных сервисах до 40%, но только 18% респондентов знают об отслеживании окупаемости ИИ-инструментов (09.02.2026).
 
 Проблема: масштаб внедрения растет быстрее, чем понимание того, какие задачи действительно улучшаются и какие способности сотрудника нужны для безопасного применения технологии.
 
@@ -38,9 +38,9 @@
 
 Научные статьи показывают неодинаковый эффект генеративного ИИ по типам задач.
 
-- В профессиональных письменных задачах ChatGPT сократил время выполнения на 40% и повысил качество на 18% (Noy & Zhang, 2023).
-- В реальной рабочей среде ИИ-помощник повысил продуктивность примерно на 15%, особенно у менее опытных сотрудников (Brynjolfsson, Li & Raymond, 2025).
-- В эксперименте с консультантами эффект GPT-4 зависел от положения задачи относительно границы возможностей ИИ: внутри границы результат улучшался, вне границы снижалась корректность решения (Dell'Acqua et al., 2026).
+- В статье Noy и Zhang ["Experimental evidence on the productivity effects of generative artificial intelligence"](https://doi.org/10.1126/science.adh2586), опубликованной в `Science`, ChatGPT сократил время выполнения профессиональных письменных задач на 40% и повысил качество на 18% (2023).
+- В статье Brynjolfsson, Li и Raymond ["Generative AI at Work"](https://doi.org/10.1093/qje/qjae044), опубликованной в `The Quarterly Journal of Economics`, ИИ-помощник в реальной рабочей среде повысил продуктивность примерно на 15%, особенно у менее опытных сотрудников (2025).
+- В статье Dell'Acqua и соавторов ["Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality"](https://doi.org/10.1287/orsc.2025.21838), опубликованной в `Organization Science`, эффект GPT-4 у консультантов зависел от положения задачи относительно границы возможностей ИИ: внутри границы результат улучшался, вне границы снижалась корректность решения (2026).
 
 Следовательно, вопрос не в том, полезен ли ИИ вообще, а в том, каким задачам он соответствует и способен ли сотрудник реализовать это соответствие в работе.
 
@@ -62,7 +62,7 @@
 
 Теоретическая основа: теория соответствия задачи и технологии.
 
-Базовая работа: Goodhue & Thompson, 1995.
+Базовая работа: Goodhue и Thompson ["Task-Technology Fit and Individual Performance"](https://doi.org/10.2307/249689), опубликованная в `MIS Quarterly` (1995).
 
 Основные постулаты теории:
 
