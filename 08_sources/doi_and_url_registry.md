@@ -1,17 +1,21 @@
-# DOI и URL registry
+# Реестр DOI и URL
 
-Статус: предварительный реестр Этапа 0. Перед финальной сдачей каждый источник должен быть проверен на доступность, точность реквизитов, тип источника и пригодность для цитирования.
+Статус: финальный реестр DOI и URL после аудита источников.
 
-| № | Источник | DOI / URL | Тип | Статус проверки |
-|---:|---|---|---|---|
-| 1 | Goodhue, D. L., & Thompson, R. L. (1995). Task-Technology Fit and Individual Performance | https://aisel.aisnet.org/misq/vol19/iss2/5/ | базовая научная теория | Предварительно добавлен; требуется финальная библиографическая проверка |
-| 2 | Noy, S., & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence | https://www.science.org/doi/10.1126/science.adh2586 | научная эмпирическая статья | Предварительно добавлен; требуется проверка полного текста и качества источника |
-| 3 | Brynjolfsson, E., Li, D., & Raymond, L. (2023). Generative AI at Work | https://www.nber.org/papers/w31161 | научная working paper / эмпирическое исследование | Предварительно добавлен; требуется проверка пригодности как одной из 5 статей |
-| 4 | Harvard Digital Data Design Institute. Navigating the Jagged Technological Frontier | https://d3.harvard.edu/navigating-the-jagged-technological-frontier/ | академический / исследовательский материал | Предварительно добавлен; использовать для обоснования неоднородности эффекта ИИ |
-| 5 | BCG. How People Can Create and Destroy Value with Generative AI | https://www.bcg.com/publications/2023/how-people-create-and-destroy-value-with-gen-ai | бизнес-источник и описание исследования консультантов | Предварительно добавлен; использовать как отраслевую и эмпирическую опору, не как единственный научный источник |
-| 6 | McKinsey. What McKinsey learned while creating its generative AI platform | https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/what-mckinsey-learned-while-creating-its-generative-ai-platform | корпоративный источник | Предварительно добавлен; подтверждает реальное внедрение ИИ в консалтинге |
-| 7 | PwC. PwC US and UK accelerate AI adoption and announce ChatGPT Enterprise relationship | https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-us-uk-accelerating-ai-chatgpt-enterprise-adoption.html | корпоративный источник | Предварительно добавлен; подтверждает масштаб внедрения ИИ в профессиональных сервисах |
-| 8 | Deloitte. Pairing Deloitte human insights with AI technology | https://www.deloitte.com/uk/en/about/story/impact/pairing-deloitte-human-insights-with-ai-technology.html | корпоративный источник | Предварительно добавлен; подтверждает внутреннего ИИ-помощника PairD |
-| 9 | Deloitte. Deloitte launches DARTbot internal chatbot | https://www2.deloitte.com/us/en/pages/about-deloitte/articles/press-releases/deloitte-launches-innovative-dartbot-internal-chatbot.html | корпоративный источник | Предварительно добавлен; подтверждает внутреннего ИИ-помощника для профессиональных задач |
-| 10 | Accenture. Accenture to invest 3 billion in AI to accelerate clients' reinvention | https://newsroom.accenture.com/news/2023/accenture-to-invest-3-billion-in-ai-to-accelerate-clients-reinvention | корпоративный источник | Предварительно добавлен; использовать как отраслевой фон |
-| 11 | OpenAI. Introducing OpenAI's Frontier Alliance partners | https://openai.com/index/frontier-alliance-partners/ | корпоративный / технологический источник | Предварительно добавлен; использовать осторожно как текущий факт партнерской экосистемы |
+Дата проверки: **2026-05-26**.
+
+| ID | Статья | DOI | Ссылка на страницу издателя | Полный текст | Проверка Q1 или сопоставимого высокого уровня | Статус |
+|---|---|---|---|---|---|---|
+| A01 | Dell'Acqua et al. (2026), `Organization Science` | `10.1287/orsc.2025.21838` | https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838 | `08_sources/full_texts/pdfs/article_01_dellacqua_jagged_frontier_organization_science_2026.pdf` | SCImago: https://www.scimagojr.com/journalsearch.php?q=22324&tip=sid | Проверено |
+| A02 | Noy & Zhang (2023), `Science` | `10.1126/science.adh2586` | https://www.science.org/doi/10.1126/science.adh2586 | `08_sources/full_texts/pdfs/article_02_noy_zhang_productivity_effects_science_2023_author_manuscript.pdf` | SCImago: https://www.scimagojr.com/journalsearch.php?q=23571&tip=sid | Проверено; авторская рукопись согласована с DOI-записью |
+| A03 | Brynjolfsson, Li & Raymond (2025), `The Quarterly Journal of Economics` | `10.1093/qje/qjae044` | https://academic.oup.com/qje/article/140/2/889/7990658 | `08_sources/full_texts/pdfs/article_03_brynjolfsson_li_raymond_generative_ai_at_work_qje_2025_green_oa.pdf` | SCImago: https://www.scimagojr.com/journalsearch.php?q=29431&tip=sid | Проверено |
+| A04 | Boussioux et al. (2024), `Organization Science` | `10.1287/orsc.2023.18430` | https://pubsonline.informs.org/doi/10.1287/orsc.2023.18430 | `08_sources/full_texts/pdfs/article_04_boussioux_crowdless_future_organization_science_2024.pdf` | SCImago: https://www.scimagojr.com/journalsearch.php?q=22324&tip=sid | Проверено |
+| A05 | Doshi, Bell, Mirzayev & Vanneste (2025), `Strategic Management Journal` | `10.1002/smj.3677` | https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3677 | `08_sources/full_texts/pdfs/article_05_doshi_bell_mirzayev_vanneste_strategic_decisions_smj_2025.pdf` | SCImago: https://www.scimagojr.com/journalsearch.php?q=23157&tip=sid | Проверено |
+
+## Примечания о статьях, не включенных в финальную пятерку
+
+| Кандидат | DOI / URL | Причина исключения из финальной пятерки |
+|---|---|---|
+| Hou et al., `Information Systems Research` | DOI `10.1287/isre.2024.0937`; https://pubsonline.informs.org/doi/10.1287/isre.2024.0937 | Эмпирическая статья Q1, но для темы консалтинга, продуктивности и стратегического соответствия задачи менее центральна, чем финальная пятерка. |
+| Doshi & Hauser, `Science Advances` | DOI `10.1126/sciadv.adn5290`; https://www.science.org/doi/10.1126/sciadv.adn5290 | Эмпирическая статья Q1, но контекст творческой художественной работы слабее связан с профессиональными услугами, чем финальная пятерка. |
+| Otis et al. | https://www.hbs.edu/ris/Publication%20Files/24-042_9ebd2f26-e292-404c-b858-3e883f0e11c0.pdf | Рабочая статья; не включена в финальную пятерку, потому что этап 2 требует журнальные статьи Q1. |

@@ -1,7 +1,25 @@
 # Финальные 5 эмпирических статей
 
-Статус: заготовка для заполнения.
+Статус: финальная пятерка эмпирических статей после аудита; используется в Таблице 2, аргументации и презентации.
 
-| № | Полная библиографическая ссылка | Журнал | Качество | DOI / URL | Роль в НИР |
-|---:|---|---|---|---|---|
-| 1 | TBD | TBD | TBD | TBD | TBD |
+Дата проверки DOI, URL, статуса Q1 или сопоставимого высокого уровня и полного текста: **2026-05-26**.
+
+| № | Полная библиографическая ссылка | Журнал | Качество | DOI / URL | Полный текст и извлечение | Роль в НИР |
+|---:|---|---|---|---|---|---|
+| 1 | Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. `Organization Science`, 37(2), 403-423. | `Organization Science`, INFORMS | SCImago Q1; журнал высокого уровня по менеджменту и организационным исследованиям | DOI: `10.1287/orsc.2025.21838`; URL: https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838 | PDF: `08_sources/full_texts/pdfs/article_01_dellacqua_jagged_frontier_organization_science_2026.pdf`; извлеченный текст: `08_sources/full_texts/extracted_text/article_01_dellacqua_jagged_frontier_extracted_text.md`; метаданные: `08_sources/full_texts/metadata/article_01_dellacqua_jagged_frontier_metadata.md` | Главная статья для консалтингового контекста и границы возможностей задачи. |
+| 2 | Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. `Science`, 381(6654), 187-192. | `Science`, AAAS | SCImago Q1; междисциплинарный журнал высокого уровня | DOI: `10.1126/science.adh2586`; URL: https://www.science.org/doi/10.1126/science.adh2586 | PDF авторской рукописи: `08_sources/full_texts/pdfs/article_02_noy_zhang_productivity_effects_science_2023_author_manuscript.pdf`; извлеченный текст: `08_sources/full_texts/extracted_text/article_02_noy_zhang_productivity_effects_extracted_text.md`; метаданные: `08_sources/full_texts/metadata/article_02_noy_zhang_productivity_effects_metadata.md` | Количественная опора для продуктивности и качества в профессиональных письменных задачах. |
+| 3 | Brynjolfsson, E., Li, D., & Raymond, L. R. (2025). Generative AI at Work. `The Quarterly Journal of Economics`, 140(2), 889-942. | `The Quarterly Journal of Economics`, Oxford University Press | SCImago Q1; экономический журнал высокого уровня | DOI: `10.1093/qje/qjae044`; URL: https://academic.oup.com/qje/article/140/2/889/7990658 | PDF: `08_sources/full_texts/pdfs/article_03_brynjolfsson_li_raymond_generative_ai_at_work_qje_2025_green_oa.pdf`; извлеченный текст: `08_sources/full_texts/extracted_text/article_03_brynjolfsson_li_raymond_generative_ai_at_work_extracted_text.md`; метаданные: `08_sources/full_texts/metadata/article_03_brynjolfsson_li_raymond_generative_ai_at_work_metadata.md` | Эмпирика реальной рабочей среды по продуктивности, прокси-показателям качества, неоднородности эффекта и обучению. |
+| 4 | Boussioux, L., Lane, J. N., Zhang, M., Jacimovic, V., & Lakhani, K. R. (2024). The Crowdless Future? Generative AI and Creative Problem-Solving. `Organization Science`, 35(5), 1589-1607. | `Organization Science`, INFORMS | SCImago Q1; журнал высокого уровня по менеджменту и организационным исследованиям | DOI: `10.1287/orsc.2023.18430`; URL: https://pubsonline.informs.org/doi/10.1287/orsc.2023.18430 | PDF: `08_sources/full_texts/pdfs/article_04_boussioux_crowdless_future_organization_science_2024.pdf`; извлеченный текст: `08_sources/full_texts/extracted_text/article_04_boussioux_crowdless_future_extracted_text.md`; метаданные: `08_sources/full_texts/metadata/article_04_boussioux_crowdless_future_metadata.md` | Опора для задач творческого решения проблем, качества и многомерной оценки результата. |
+| 5 | Doshi, A. R., Bell, J. J., Mirzayev, E., & Vanneste, B. S. (2025). Generative artificial intelligence and evaluating strategic decisions. `Strategic Management Journal`, 46(3), 583-610. | `Strategic Management Journal`, Wiley | SCImago Q1; журнал высокого уровня по стратегическому менеджменту | DOI: `10.1002/smj.3677`; URL: https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3677 | PDF: `08_sources/full_texts/pdfs/article_05_doshi_bell_mirzayev_vanneste_strategic_decisions_smj_2025.pdf`; извлеченный текст: `08_sources/full_texts/extracted_text/article_05_doshi_bell_mirzayev_vanneste_strategic_decisions_extracted_text.md`; метаданные: `08_sources/full_texts/metadata/article_05_doshi_bell_mirzayev_vanneste_strategic_decisions_metadata.md` | Опора для стратегических консалтинговых задач, экспертной оценки и риска качества. |
+
+## Проверка против требований этапа 2
+
+| Требование | Статус |
+|---|---|
+| 5 финальных статей | Закрыто: статьи 1-5. |
+| Только эмпирические статьи | Закрыто: каждая статья имеет собственные данные и эмпирический дизайн. |
+| Q1 или сопоставимый высокий уровень | Закрыто: Science, QJE, Organization Science, Strategic Management Journal подтверждены как журналы Q1 или сопоставимого высокого уровня. |
+| DOI/URL проверены | Закрыто: DOI и ссылки на страницы издателей указаны для всех пяти. |
+| Полный текст сохранен или извлечен | Закрыто: PDF сохранен для всех пяти; извлеченный текст и метаданные созданы. |
+| Отраслевые отчеты не подменяют статьи | Закрыто: финальный корпус состоит только из научных журнальных статей. |
+| Опорные статьи этапа 3 | Закрыто: для Таблицы 3 выбраны Dell'Acqua et al. (2026) и Brynjolfsson, Li & Raymond (2025); обе статьи входят в финальную пятерку и подтверждены фрагментом `PASS_GATE_3_ANCHOR_ARTICLES`. |

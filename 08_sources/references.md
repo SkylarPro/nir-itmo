@@ -1,48 +1,26 @@
-# Список литературы и источников
+# References
 
-Статус: предварительный реестр источников Этапа 0. Финальная библиография будет сформирована после поиска литературы, проверки DOI/URL, качества журналов и пригодности статей под задание.
+Статус: список литературы Gate 2 заполнен.
 
-## Базовая теория
+## Финальные 5 эмпирических статей
 
-1. Goodhue, D. L., & Thompson, R. L. (1995). Task-Technology Fit and Individual Performance. MIS Quarterly.
-   URL для проверки: https://aisel.aisnet.org/misq/vol19/iss2/5/
-   DOI: https://doi.org/10.2307/249689
-   Локальный рабочий текст: `08_sources/full_texts/extracted_text/goodhue_thompson_1995_task_technology_fit_and_individual_performance_ru_ocr.txt`.
+1. Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. `Organization Science`, 37(2), 403-423. https://doi.org/10.1287/orsc.2025.21838
 
-## Научные статьи и академические материалы для проверки
+2. Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. `Science`, 381(6654), 187-192. https://doi.org/10.1126/science.adh2586
 
-1. Noy, S., & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence. Science.
-   URL для проверки: https://www.science.org/doi/10.1126/science.adh2586
+3. Brynjolfsson, E., Li, D., & Raymond, L. R. (2025). Generative AI at Work. `The Quarterly Journal of Economics`, 140(2), 889-942. https://doi.org/10.1093/qje/qjae044
 
-2. Brynjolfsson, E., Li, D., & Raymond, L. (2023). Generative AI at Work.
-   URL для проверки: https://www.nber.org/papers/w31161
+4. Boussioux, L., Lane, J. N., Zhang, M., Jacimovic, V., & Lakhani, K. R. (2024). The Crowdless Future? Generative AI and Creative Problem-Solving. `Organization Science`, 35(5), 1589-1607. https://doi.org/10.1287/orsc.2023.18430
 
-3. Harvard Digital Data Design Institute. Navigating the Jagged Technological Frontier.
-   URL для проверки: https://d3.harvard.edu/navigating-the-jagged-technological-frontier/
+5. Doshi, A. R., Bell, J. J., Mirzayev, E., & Vanneste, B. S. (2025). Generative artificial intelligence and evaluating strategic decisions. `Strategic Management Journal`, 46(3), 583-610. https://doi.org/10.1002/smj.3677
 
-4. BCG. How People Can Create and Destroy Value with Generative AI.
-   URL для проверки: https://www.bcg.com/publications/2023/how-people-create-and-destroy-value-with-gen-ai
+## Теоретическая основа для НИР
 
-## Отраслевые и бизнес-источники
+6. Goodhue, D. L., & Thompson, R. L. (1995). Task-Technology Fit and Individual Performance. `MIS Quarterly`, 19(2), 213-236. https://doi.org/10.2307/249689
 
-1. McKinsey. What McKinsey learned while creating its generative AI platform.
-   URL для проверки: https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/what-mckinsey-learned-while-creating-its-generative-ai-platform
+## Longlist and reserve candidates
 
-2. PwC. PwC US and UK accelerate AI adoption and announce ChatGPT Enterprise relationship.
-   URL для проверки: https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-us-uk-accelerating-ai-chatgpt-enterprise-adoption.html
+7. Hou, J., Wang, L., Wang, G., Wang, J., & Yang, S. (2025). The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. `Information Systems Research`. https://doi.org/10.1287/isre.2024.0937
 
-3. Deloitte. Pairing Deloitte human insights with AI technology.
-   URL для проверки: https://www.deloitte.com/uk/en/about/story/impact/pairing-deloitte-human-insights-with-ai-technology.html
+8. Doshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. `Science Advances`, 10(28), eadn5290. https://doi.org/10.1126/sciadv.adn5290
 
-4. Deloitte. Deloitte launches DARTbot internal chatbot.
-   URL для проверки: https://www2.deloitte.com/us/en/pages/about-deloitte/articles/press-releases/deloitte-launches-innovative-dartbot-internal-chatbot.html
-
-5. Accenture. Accenture to invest 3 billion in AI to accelerate clients' reinvention.
-   URL для проверки: https://newsroom.accenture.com/news/2023/accenture-to-invest-3-billion-in-ai-to-accelerate-clients-reinvention
-
-6. OpenAI. Introducing OpenAI's Frontier Alliance partners.
-   URL для проверки: https://openai.com/index/frontier-alliance-partners/
-
-## Правило использования источников
-
-Корпоративные источники используются для подтверждения реального внедрения ИИ в консалтинговых и профессиональных сервисных компаниях. Научные статьи используются для доказательства связей между генеративным ИИ, типом задачи, продуктивностью, качеством и риском ошибок. Эти два типа источников нельзя смешивать: пресс-релиз подтверждает факт внедрения, но не заменяет научное доказательство эффекта.
